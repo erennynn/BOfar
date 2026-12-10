@@ -1,19 +1,23 @@
-# BOfar 📈 — Borsa öğrenme uygulaması
+# BOfar 3.0 📈
 
-Duolingo tarzı kısa, eğlenceli derslerle borsa kavramlarını öğrenmek için başlangıç Android uygulaması.
+Borsa kavramlarını kısa, eğlenceli ve etkileşimli derslerle öğretmek için hazırlanmış Android uygulaması.
 
-## Özellikler
-- Samimi, kısa dersler ve örnekler
-- Mini quizler ve puan sistemi
-- Günlük öğrenme serisi görünümü (demo)
-- Borsa terimleri: hisse, risk, çeşitlendirme, endeks, emir türleri
-- Tamamen eğitim amaçlı; gerçek para yatırma, al-sat veya yatırım tavsiyesi yok
+## 3.0 yenilikleri
+- Özel çizilmiş, uygulama içinde animasyonlu BOfar maskotu
+- Mutlu ve üzgün maskot ifadeleri
+- Butonlarda küçük dokunma animasyonları
+- Duolingo esintili dikey ders haritası
+- Ders kilitleri: sonraki ders, önceki ders tamamlanınca açılır
+- Tamamlanan derslerin işaretlenmesi ve ders başına bir kez XP kazanımı
+- XP, günlük seri ve kurtarma hakkı bilgilerinin cihazda saklanması
+- Doğru/yanlış cevap sesleri
 
-## APK oluşturma (GitHub üzerinden)
-1. Bu klasörün içeriğini yeni bir GitHub reposuna yükle.
-2. GitHub'da **Actions** sekmesine gir.
-3. `Build BOfar APK` iş akışını seçip çalışmasını bekle.
-4. İşlem bitince workflow sayfasındaki **Artifacts** bölümünden `BOfar-debug-apk` dosyasını indir.
-5. ZIP içinden APK'yı çıkar. Android cihazında kurulum için GitHub'dan indirdiğin APK'ya izin vermen gerekebilir.
+## APK oluşturma (GitHub)
+1. ZIP içeriğini GitHub deponun ana klasörüne yükle ve mevcut dosyaların üzerine yaz.
+2. `.github/workflows/build.yml` dosyasının da depoda bulunduğunu kontrol et.
+3. GitHub'da **Eylemler** sekmesine gir.
+4. **Build BOfar APK** iş akışını çalıştır.
+5. İşlem bitince **Artifacts** bölümünden `BOfar-debug-apk` dosyasını indir.
+6. ZIP içinden APK'yı çıkarıp Android cihazına kur.
 
-> İlk Android projesi için basit bir demo. Daha sonra dersler, ilerleme kaydı, animasyonlar ve gerçek simülasyon ekranı eklenebilir.
+> Uygulama yalnızca eğitim amaçlıdır. Gerçek para ile işlem yapmaz ve yatırım tavsiyesi vermez.
