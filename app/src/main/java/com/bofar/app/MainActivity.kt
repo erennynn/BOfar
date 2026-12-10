@@ -79,7 +79,15 @@ class MainActivity : Activity() {
         root.addView(text("Borsayı öğren. Panik yapma. Grafiğe trip atma. 😎",17f,navy))
         root.addView(text("⭐ $xp XP     🔥 $streak günlük seri     🛟 $rescues kurtarma hakkı",17f,navy,true))
         root.addView(text("BUGÜNÜN GÖREVİ\\nBir ders öğren + mini quiz çöz",18f,navy,true))
-        lessons.forEachIndexed { i,l -> root.addView(button("${if(completed.contains(i)) "✅" else "🔓"}  ${i+1}. ${l.title}  ·  ${l.points} XP") { lesson(i) } }
+        
+lessons.forEachIndexed { i, l ->
+    root.addView(
+        button("${if(completed.contains(i)) "✅" else "🔓"}  ${i+1}. ${l.title}  ·  ${l.points} XP") {
+            lesson(i)
+        }
+    )
+}
+
         root.addView(button("Seri kurtarma hakkında") { rescueInfo() })
         root.addView(text("BOfar eğitim amaçlıdır; gerçek para ile işlem yapmaz ve yatırım tavsiyesi vermez.",13f,Color.DKGRAY))
     }
